@@ -8,13 +8,13 @@ I enjoy exploring the mathematics, algorithms, and systems behind the things I b
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="./assets/orca-dark.gif">
+    srcset="./previews/orca-dark.gif">
   <source
     media="(prefers-color-scheme: light)"
-    srcset="./assets/orca-light.gif">
+    srcset="./previews/orca-light.gif">
   <img
     alt="Orca Sea"
-    src="./assets/orca-light.gif"
+    src="./previews/orca-light.gif"
     width="100%">
 </picture>
 
